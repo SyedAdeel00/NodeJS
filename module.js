@@ -43,13 +43,10 @@ const fs = require('fs');
 // console.log("File Content: ", data );
 
 // *** WRITING FILES ***
-
-// fs.writeFile('newFile.txt', "This is a new file created from fs module", (err) => {
-//   if(err){
-//     console.log("Error writing file: ", err)
-//   }
-//   console.log("Successfully written to new file ");
-// })
+// fs.writeFile('newFile.txt','Hello World',(err) => {
+//   if(err){console.log("Error Writing to file: ", err)}
+//   console.log("Successfully written to file");
+//   })
 
 //  append file content to existing file
 // fs.appendFile('newFile.txt',"\n Appending to existing file", (err) => {
@@ -68,9 +65,7 @@ const fs = require('fs');
 // })
 
 // renaming a file 
-// fs.rename('content.txt', 'content-renamed.txt', (err) => {
-//   if(err){
-//     console.log("error renaming the file: ", err);
-//   }
-//   console.log("File renamed successfully");
-// })
+fs.rename('newFile.txt','file.txt',(err) => {
+  if(err){console.log("error renaming file: ", err)};
+  console.log("file renamed");
+})
