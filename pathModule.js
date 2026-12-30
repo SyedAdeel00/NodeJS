@@ -16,7 +16,7 @@ const path = require ('path')
 // console.log(path.extname(filePath));
 
 //  4- path.join()
-const filePath = path.join('Desktop','Nodejs','app.js')
+// const filePath = path.join('Desktop','Nodejs','app.js')
 // console.log(filePath)
 
 //  5 - path.resolve
@@ -24,4 +24,4 @@ const filePath = path.join('Desktop','Nodejs','app.js')
 // console.log(filePath);
 
 // 6 - path.parse()
-console.log(path.parse(filePath));
+// console.log(path.parse(filePath));
